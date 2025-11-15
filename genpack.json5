@@ -1,0 +1,16 @@
+{
+    profile: "paravirt",
+    packages:[
+        "www-servers/nginx",
+        "sys-apps/yarn",
+        "dev-db/mysql",
+        "dev-vcs/git",
+    ],
+    use: {
+        "app-misc/mime-types": "nginx",
+        "dev-vcs/git": "-perl",
+        "net-libs/nodejs": "npm",
+
+    },
+    services:["mysqld","hedgedoc","nginx"]
+}
